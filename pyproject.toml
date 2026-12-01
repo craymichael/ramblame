@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ramblame"
+version = "0.1.0"
+description = "Which applications are using my RAM? Per-app memory (PSS) for Linux, grouped by process tree."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+dependencies = ["rich>=10"]
+keywords = ["memory", "ram", "pss", "htop", "linux", "monitoring"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Monitoring",
+]
+
+[project.optional-dependencies]
+gui = ["matplotlib"]
+
+[project.urls]
+Homepage = "https://github.com/craymichael/ramblame"
+
+[project.scripts]
+ramblame = "ramblame:main"
+
+[tool.setuptools]
+py-modules = ["ramblame"]
