@@ -4,22 +4,7 @@
 
 `htop` shows hundreds of processes, and even with tree view you can't easily tell how much memory *Firefox* or *Steam* actually uses. Adding up the RSS column over-counts badly, because every process gets charged in full for the libraries and memory it shares with others. `ramblame` gives you one line per application with numbers that actually add up.
 
-```
-RAM 30.0G used of 62.7G (48%)  ·  32.8G available  ·  swap 5.7G/69.1G  ·  VRAM 5.5G/24.0G
-████████████████████████████████████████████████████████████▓▓▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░░░░░░░░░░░░░░░░░░░
-█ apps 28.6G   ▓ kernel & other 1.3G   ▒ cache 18.0G (reclaimable)   ░ free 14.8G
-
- Application      Procs   Memory                                    % RAM   Private    Swap    VRAM   Σ RSS
- ──────────────────────────────────────────────────────────────────────────────────────────────────────────
- firefox             35    17.3G   █████████████████████████████▒   27.5%     16.9G            830M   21.4G
- steam               17     1.9G   ███░                              3.0%      1.8G    514M   87.0M    2.1G
- Mailspring          18     1.9G   ███░░                             3.0%      1.7G    1.1G    105M    2.2G
- brave               24     1.3G   ██░                               2.1%      1.1G    257M   32.0M    2.9G
- kitty ×6            14     1.0G   ██                                1.7%     1023M   18.1M    127M    1.5G
- slack                9     498M   █                                 0.8%      433M    195M    157M    688M
- Discord              7     446M   █                                 0.7%      399M    193M    192M    587M
- …
-```
+![ramblame showing per-application memory usage](docs/screenshot.png)
 
 ## What it does differently
 
